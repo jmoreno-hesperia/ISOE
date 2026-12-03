@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-02T07:35:38.433239+00:00",
+  "updatedAt": "2026-12-03T07:38:46.724911+00:00",
   "apps": [
     {
       "id": "Adobe.Acrobat.Reader.64-bit",
@@ -54,8 +54,28 @@
       "id": "Oracle.JavaRuntimeEnvironment",
       "name": "Java Runtime",
       "publisher": "Oracle",
-      "available": false,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "available": true,
+      "version": "8.0.5130.4",
+      "architecture": "x64",
+      "url": "https://javadl.oracle.com/webapps/download/AutoDL?BundleId=254205_0d75e87f2be44001b911a40e63560df4",
+      "sha256": "1F82AC0241C8D63E455C149759F92FA1BE3E1B0A79ACE323C8E73B83D79E7176",
+      "type": "exe",
+      "arguments": "/s REBOOT=0 SPONSORS=0 AUTO_UPDATE=0",
+      "successCodes": [
+        0,
+        1641,
+        3010
+      ],
+      "productCodes": [
+        "{77424AE4-039E-4CA4-87B4-2F64180513F0}"
+      ],
+      "upgradeCodes": [
+        "{57BDA5C6-443C-4D65-B233-282396418000}"
+      ],
+      "detectionNames": [
+        "Java 8 Update 513 (64-bit)"
+      ],
+      "detectionPublishers": []
     },
     {
       "id": "7zip.7zip",
@@ -85,8 +105,24 @@
       "name": "AnyDesk",
       "publisher": "AnyDesk",
       "allowX86": true,
-      "available": false,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "available": true,
+      "version": "9.8.4",
+      "architecture": "x86",
+      "url": "https://download.anydesk.com/AnyDesk.exe",
+      "sha256": "3F5A98B1A162AE3B3ADF07DF38CD554943E79919FF4AE90B44F392959887DA22",
+      "type": "exe",
+      "arguments": "--install \"C:\\Program Files (x86)\\AnyDesk\" --silent --update-auto --create-desktop-icon --create-shortcuts",
+      "successCodes": [
+        0,
+        1641,
+        3010
+      ],
+      "productCodes": [
+        "AnyDesk"
+      ],
+      "upgradeCodes": [],
+      "detectionNames": [],
+      "detectionPublishers": []
     },
     {
       "id": "Microsoft.Office",
@@ -99,8 +135,22 @@
       "id": "TeamViewer.TeamViewer.QuickSupport",
       "name": "TeamViewer QuickSupport",
       "publisher": "TeamViewer",
-      "available": false,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "available": true,
+      "version": "Última oficial",
+      "architecture": "x64",
+      "url": "https://download.teamviewer.com/download/TeamViewerQS_x64.exe",
+      "sha256": "DCEC2877AA596D443222220D0DD399CAC11BE0385DB66B949C71D31A947E067D",
+      "type": "portable",
+      "arguments": "",
+      "successCodes": [
+        0,
+        1641,
+        3010
+      ],
+      "productCodes": [],
+      "upgradeCodes": [],
+      "detectionNames": [],
+      "detectionPublishers": []
     }
   ]
 }
