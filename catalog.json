@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T07:38:46.724911+00:00",
+  "updatedAt": "2026-12-04T06:18:35.692957+00:00",
   "apps": [
     {
       "id": "Adobe.Acrobat.Reader.64-bit",
@@ -116,8 +116,9 @@
     {
       "id": "TeamViewer.TeamViewer.QuickSupport",
       "name": "TeamViewer QuickSupport",
+      "publisher": "TeamViewer",
       "available": false,
-      "reason": "Requiere ISOE v1.1.0 o posterior"
+      "reason": "HTTP Error 429: Too Many Requests"
     }
   ]
 }
