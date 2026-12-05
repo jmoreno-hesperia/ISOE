@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:18:35.692957+00:00",
+  "updatedAt": "2026-12-05T14:26:31.541098+00:00",
   "apps": [
     {
       "id": "Adobe.Acrobat.Reader.64-bit",
@@ -109,16 +109,14 @@
     {
       "id": "Microsoft.Office",
       "name": "Microsoft 365 (Office)",
-      "publisher": "Microsoft",
       "available": false,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "reason": "Requiere ISOE v1.1.0 o posterior"
     },
     {
       "id": "TeamViewer.TeamViewer.QuickSupport",
       "name": "TeamViewer QuickSupport",
-      "publisher": "TeamViewer",
       "available": false,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "reason": "Requiere ISOE v1.1.0 o posterior"
     }
   ]
 }

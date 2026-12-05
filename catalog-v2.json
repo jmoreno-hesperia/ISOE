@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-04T06:18:35.692957+00:00",
+  "updatedAt": "2026-12-05T14:26:31.541098+00:00",
   "apps": [
     {
       "id": "Adobe.Acrobat.Reader.64-bit",
@@ -128,15 +128,39 @@
       "id": "Microsoft.Office",
       "name": "Microsoft 365 (Office)",
       "publisher": "Microsoft",
-      "available": false,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "available": true,
+      "version": "ODT 16.0.20527.20150",
+      "architecture": "x64",
+      "bootstrapArchitecture": "x86",
+      "type": "office-odt",
+      "url": "https://download.microsoft.com/download/6c1eeb25-cf8b-41d9-8d0d-cc1dbc032140/officedeploymenttool_20527-20150.exe",
+      "sha256": "28BC762075C758B5EF841FE94487565168DEEED59F78DED5D5DFDFB08A9E827A",
+      "arguments": "/configure",
+      "successCodes": [
+        0,
+        3010
+      ]
     },
     {
       "id": "TeamViewer.TeamViewer.QuickSupport",
       "name": "TeamViewer QuickSupport",
       "publisher": "TeamViewer",
-      "available": false,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "available": true,
+      "version": "Última oficial",
+      "architecture": "x64",
+      "url": "https://download.teamviewer.com/download/TeamViewerQS_x64.exe",
+      "sha256": "DCEC2877AA596D443222220D0DD399CAC11BE0385DB66B949C71D31A947E067D",
+      "type": "portable",
+      "arguments": "",
+      "successCodes": [
+        0,
+        1641,
+        3010
+      ],
+      "productCodes": [],
+      "upgradeCodes": [],
+      "detectionNames": [],
+      "detectionPublishers": []
     }
   ]
 }
