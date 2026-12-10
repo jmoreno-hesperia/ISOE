@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T19:00:37.461363+00:00",
+  "updatedAt": "2026-12-10T20:57:02.338983+00:00",
   "apps": [
     {
       "id": "Adobe.Acrobat.Reader.64-bit",
@@ -149,7 +149,7 @@
       "version": "Última oficial",
       "architecture": "x64",
       "url": "https://download.teamviewer.com/download/TeamViewerQS_x64.exe",
-      "sha256": "9213F96AE1225B0BF91B70F0140C657806DAF4909289EC7D6503042629AA176D",
+      "sha256": "A3851723E9825B72D13AE56B57AE400D6934B02902701905CB946A8860405435",
       "type": "portable",
       "arguments": "",
       "successCodes": [
