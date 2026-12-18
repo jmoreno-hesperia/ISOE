@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T11:43:35.159045+00:00",
+  "updatedAt": "2026-12-18T11:24:02.271666+00:00",
   "apps": [
     {
       "id": "Adobe.Acrobat.Reader.64-bit",
@@ -106,10 +106,10 @@
       "publisher": "AnyDesk",
       "allowX86": true,
       "available": true,
-      "version": "9.8.5",
+      "version": "9.8.6",
       "architecture": "x86",
       "url": "https://download.anydesk.com/AnyDesk.exe",
-      "sha256": "B25C0CBF0BF56431A3F1DF99B7BC3BEA4434533A7B4A93A93A51CCE6C2955790",
+      "sha256": "12EAA51C45EDD1EA95CA6808D96FE1E7E33485A90F601B5CC138226A3B222041",
       "type": "exe",
       "arguments": "--install \"C:\\Program Files (x86)\\AnyDesk\" --silent --update-auto --create-desktop-icon --create-shortcuts",
       "successCodes": [
