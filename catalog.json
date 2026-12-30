@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T13:36:31.653402+00:00",
+  "updatedAt": "2026-12-30T12:53:47.743506+00:00",
   "apps": [
     {
       "id": "Adobe.Acrobat.Reader.64-bit",
@@ -82,10 +82,10 @@
       "name": "7-Zip",
       "publisher": "Igor Pavlov",
       "available": true,
-      "version": "26.06",
+      "version": "26.07",
       "architecture": "x64",
-      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
-      "sha256": "9B697F65ECC2D9B0152F5EE96D72DDE522A7827690349D9307935DACF40F42EC",
+      "url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.exe",
+      "sha256": "8E060D5A418D7F546BFE731676C8ECCF7955F529F17B15A33BF4059200C37E49",
       "type": "exe",
       "arguments": "/S",
       "successCodes": [
